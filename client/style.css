@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+}
+
+header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1{
+    color: #38bdf8;
+}
+
+.container{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* FORM */
+
+.form-section{
+    flex: 1;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.form-section h2{
+    margin-bottom: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+select,
+textarea{
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+button{
+    padding: 12px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.03);
+}
+
+/* TABLE */
+
+.table-section{
+    flex: 2;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.table-section h2{
+    margin-bottom: 20px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+}
+
+.delete-btn{
+    background: red;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction: column;
+    }
+
+}
+/* CONTROLS */
+
+.controls{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.controls input,
+.controls select{
+    flex: 1;
+}
+
+/* STATS */
+
+.stats{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.stat-card{
+    background: #334155;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+.stat-card h3{
+    color: #38bdf8;
+    font-size: 28px;
+}
+
+/* ACTION BUTTONS */
+
+.edit-btn{
+    background: orange;
+    margin-right: 5px;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.delete-btn{
+    background: red;
+}
+/* DARK MODE */
+
+.dark-mode{
+    background: #0f172a;
+    color: white;
+}
+
+.dark-mode .container,
+.dark-mode .form-section,
+.dark-mode .table-section,
+.dark-mode .stat-card{
+    background: #1e293b;
+    color: white;
+}
+
+#themeToggle{
+    padding: 10px 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+/* AUTH */
+
+.auth-container{
+
+    width: 350px;
+
+    margin: 100px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+    text-align: center;
+
+}
+
+.auth-container input{
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin: 10px 0;
+
+}
+.header-top{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+#logoutBtn{
+
+    padding: 10px 15px;
+
+    background: crimson;
+
+    color: black;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    margin-left: 10px;
+
+}
+/* EXPORT BUTTONS */
+
+.export-buttons{
+
+    margin-bottom: 20px;
+
+}
+
+.export-buttons button{
+
+    padding: 10px 15px;
+
+    margin-right: 10px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background: #2563eb;
+
+    color: white;
+
+}

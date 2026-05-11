@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Admin CRM Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="header-top">
+
+            <h1>
+                Advanced Admin CRM Dashboard
+            </h1>
+
+            <div>
+
+                <button id="themeToggle">
+                    Dark Mode
+                </button>
+
+                <button id="logoutBtn">
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="container">
+
+        <!-- FORM SECTION -->
+
+        <div class="form-section">
+
+            <h2>Add New Lead</h2>
+
+            <form id="leadForm">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Client Name"
+                       required>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Client Email"
+                       required>
+
+                <select id="status">
+
+                    <option value="New">
+                        New
+                    </option>
+
+                    <option value="Contacted">
+                        Contacted
+                    </option>
+
+                    <option value="Converted">
+                        Converted
+                    </option>
+
+                </select>
+
+                <textarea id="notes"
+                          placeholder="Notes"></textarea>
+
+                <button type="submit">
+                    Add Lead
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- TABLE SECTION -->
+
+        <div class="table-section">
+
+            <h2>Lead Dashboard</h2>
+              <div class="table-section">
+
+    <h2>Lead Dashboard</h2>
+
+    <!-- EXPORT BUTTONS -->
+
+    <div class="export-buttons">
+
+        <button id="excelBtn">
+            Export Excel
+        </button>
+
+        <button id="pdfBtn">
+            Export PDF
+        </button>
+
+    </div>
+            <!-- SEARCH + FILTER -->
+
+            <div class="controls">
+
+                <input type="text"
+                       id="searchInput"
+                       placeholder="Search by Name">
+
+                <select id="filterStatus">
+
+                    <option value="All">
+                        All Status
+                    </option>
+
+                    <option value="New">
+                        New
+                    </option>
+
+                    <option value="Contacted">
+                        Contacted
+                    </option>
+
+                    <option value="Converted">
+                        Converted
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- STATS -->
+
+            <div class="stats">
+
+                <div class="stat-card">
+
+                    <h3 id="totalLeads">
+                        0
+                    </h3>
+
+                    <p>Total Leads</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h3 id="convertedLeads">
+                        0
+                    </h3>
+
+                    <p>Converted</p>
+
+                </div>
+
+            </div>
+
+            <!-- CHART -->
+
+            <canvas id="leadChart"></canvas>
+
+            <!-- TABLE -->
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>Status</th>
+
+                        <th>Notes</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="leadTableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</body>
+
+</html>
